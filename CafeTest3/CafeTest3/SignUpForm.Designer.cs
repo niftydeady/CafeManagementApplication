@@ -39,16 +39,20 @@
             txtConfirmPassword = new TextBox();
             btnRegister = new Button();
             btnCancel = new Button();
-            pictureBox1 = new PictureBox();
             pnlSignin = new Panel();
+            SignupLogo = new PictureBox();
             panel1 = new Panel();
             panel2 = new Panel();
+            pictureBox1 = new PictureBox();
             button1 = new Button();
             btnClose = new Button();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            pictureBox2 = new PictureBox();
             pnlSignin.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)SignupLogo).BeginInit();
             panel1.SuspendLayout();
             panel2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
             // label1
@@ -143,21 +147,10 @@
             btnCancel.UseVisualStyleBackColor = true;
             btnCancel.Click += btnCancel_Click;
             // 
-            // pictureBox1
-            // 
-            pictureBox1.BackColor = Color.Transparent;
-            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(182, 12);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(125, 62);
-            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox1.TabIndex = 10;
-            pictureBox1.TabStop = false;
-            // 
             // pnlSignin
             // 
             pnlSignin.BackColor = Color.White;
-            pnlSignin.Controls.Add(pictureBox1);
+            pnlSignin.Controls.Add(SignupLogo);
             pnlSignin.Controls.Add(label1);
             pnlSignin.Controls.Add(btnCancel);
             pnlSignin.Controls.Add(label2);
@@ -175,6 +168,17 @@
             pnlSignin.TabIndex = 11;
             pnlSignin.Paint += pnlSignin_Paint;
             // 
+            // SignupLogo
+            // 
+            SignupLogo.Image = Properties.Resources.coffeicon;
+            SignupLogo.Location = new Point(197, 4);
+            SignupLogo.Margin = new Padding(3, 4, 3, 4);
+            SignupLogo.Name = "SignupLogo";
+            SignupLogo.Size = new Size(71, 69);
+            SignupLogo.SizeMode = PictureBoxSizeMode.Zoom;
+            SignupLogo.TabIndex = 11;
+            SignupLogo.TabStop = false;
+            // 
             // panel1
             // 
             panel1.BackColor = Color.FromArgb(43, 39, 38);
@@ -189,6 +193,7 @@
             // panel2
             // 
             panel2.BackColor = Color.FromArgb(43, 39, 38);
+            panel2.Controls.Add(pictureBox1);
             panel2.Controls.Add(button1);
             panel2.Dock = DockStyle.Top;
             panel2.Location = new Point(0, 0);
@@ -196,6 +201,17 @@
             panel2.Size = new Size(657, 60);
             panel2.TabIndex = 2;
             panel2.MouseDown += panel1_MouseDown;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = Properties.Resources.coffeicon;
+            pictureBox1.Location = new Point(0, 0);
+            pictureBox1.Margin = new Padding(3, 4, 3, 4);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(58, 60);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 12;
+            pictureBox1.TabStop = false;
             // 
             // button1
             // 
@@ -223,6 +239,16 @@
             btnClose.UseVisualStyleBackColor = true;
             btnClose.Click += btnClose_Click;
             // 
+            // pictureBox2
+            // 
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(-58, 60);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(715, 448);
+            pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox2.TabIndex = 13;
+            pictureBox2.TabStop = false;
+            // 
             // SignUpForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -231,16 +257,19 @@
             ClientSize = new Size(657, 498);
             Controls.Add(panel1);
             Controls.Add(pnlSignin);
+            Controls.Add(pictureBox2);
             FormBorderStyle = FormBorderStyle.None;
             MaximizeBox = false;
             Name = "SignUpForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "SignUpForm";
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             pnlSignin.ResumeLayout(false);
             pnlSignin.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)SignupLogo).EndInit();
             panel1.ResumeLayout(false);
             panel2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
         }
 
@@ -256,11 +285,13 @@
         private TextBox txtConfirmPassword;
         private Button btnRegister;
         private Button btnCancel;
-        private PictureBox pictureBox1;
         private Panel pnlSignin;
         private Panel panel1;
         private Button btnClose;
         private Panel panel2;
         private Button button1;
+        private PictureBox SignupLogo;
+        private PictureBox pictureBox1;
+        private PictureBox pictureBox2;
     }
 }

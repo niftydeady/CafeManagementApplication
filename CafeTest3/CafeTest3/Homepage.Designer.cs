@@ -30,6 +30,7 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Homepage));
             panelNavigation = new Panel();
+            appCloseBtn = new RoundedButton();
             shoppingBagIcon = new PictureBox();
             flowLayoutPanelNavigation = new FlowLayoutPanel();
             lblHome = new Label();
@@ -162,25 +163,44 @@
             // 
             // panelNavigation
             // 
-            panelNavigation.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             panelNavigation.BackColor = Color.FromArgb(34, 24, 18);
+            panelNavigation.Controls.Add(appCloseBtn);
             panelNavigation.Controls.Add(shoppingBagIcon);
             panelNavigation.Controls.Add(flowLayoutPanelNavigation);
             panelNavigation.Controls.Add(roundedBtnOrderNow);
             panelNavigation.Controls.Add(lblLogoName);
             panelNavigation.Controls.Add(MainLogo);
+            panelNavigation.Dock = DockStyle.Top;
             panelNavigation.Location = new Point(0, 0);
             panelNavigation.Name = "panelNavigation";
-            panelNavigation.Size = new Size(1266, 70);
+            panelNavigation.Size = new Size(1249, 70);
             panelNavigation.TabIndex = 0;
             panelNavigation.Paint += panelNavigation_Paint;
+            // 
+            // appCloseBtn
+            // 
+            appCloseBtn.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            appCloseBtn.BackColor = Color.Tan;
+            appCloseBtn.BorderColor = Color.Transparent;
+            appCloseBtn.BorderRadius = 8;
+            appCloseBtn.BorderSize = 0;
+            appCloseBtn.FlatAppearance.BorderSize = 0;
+            appCloseBtn.FlatStyle = FlatStyle.Flat;
+            appCloseBtn.ForeColor = Color.White;
+            appCloseBtn.Location = new Point(1189, 3);
+            appCloseBtn.Name = "appCloseBtn";
+            appCloseBtn.Size = new Size(57, 29);
+            appCloseBtn.TabIndex = 3;
+            appCloseBtn.Text = "❌";
+            appCloseBtn.UseVisualStyleBackColor = false;
+            appCloseBtn.Click += appCloseBtn_Click;
             // 
             // shoppingBagIcon
             // 
             shoppingBagIcon.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             shoppingBagIcon.BackColor = Color.Transparent;
             shoppingBagIcon.Image = Properties.Resources.bag;
-            shoppingBagIcon.Location = new Point(1023, 11);
+            shoppingBagIcon.Location = new Point(1000, 17);
             shoppingBagIcon.Name = "shoppingBagIcon";
             shoppingBagIcon.Size = new Size(44, 41);
             shoppingBagIcon.SizeMode = PictureBoxSizeMode.Zoom;
@@ -207,6 +227,7 @@
             // 
             lblHome.AutoSize = true;
             lblHome.BackColor = Color.Transparent;
+            lblHome.Cursor = Cursors.Hand;
             lblHome.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold);
             lblHome.ForeColor = Color.FromArgb(209, 192, 172);
             lblHome.Location = new Point(15, 20);
@@ -216,11 +237,14 @@
             lblHome.TabIndex = 1;
             lblHome.Text = "HOME";
             lblHome.Click += lblHome_Click;
+            lblHome.MouseEnter += lblAboutUs_MouseEnter;
+            lblHome.MouseLeave += lblAboutUs_MouseLeave;
             // 
             // lblAboutUs
             // 
             lblAboutUs.AutoSize = true;
             lblAboutUs.BackColor = Color.Transparent;
+            lblAboutUs.Cursor = Cursors.Hand;
             lblAboutUs.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold);
             lblAboutUs.ForeColor = Color.FromArgb(209, 192, 172);
             lblAboutUs.Location = new Point(98, 20);
@@ -229,11 +253,15 @@
             lblAboutUs.Size = new Size(81, 20);
             lblAboutUs.TabIndex = 6;
             lblAboutUs.Text = "ABOUT US";
+            lblAboutUs.Click += lblAboutUs_Click;
+            lblAboutUs.MouseEnter += lblAboutUs_MouseEnter;
+            lblAboutUs.MouseLeave += lblAboutUs_MouseLeave;
             // 
             // lblMENU
             // 
             lblMENU.AutoSize = true;
             lblMENU.BackColor = Color.Transparent;
+            lblMENU.Cursor = Cursors.Hand;
             lblMENU.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold);
             lblMENU.ForeColor = Color.FromArgb(209, 192, 172);
             lblMENU.Location = new Point(209, 20);
@@ -242,11 +270,14 @@
             lblMENU.Size = new Size(54, 20);
             lblMENU.TabIndex = 5;
             lblMENU.Text = "MENU";
+            lblMENU.MouseEnter += lblAboutUs_MouseEnter;
+            lblMENU.MouseLeave += lblAboutUs_MouseLeave;
             // 
             // lblLocations
             // 
             lblLocations.AutoSize = true;
             lblLocations.BackColor = Color.Transparent;
+            lblLocations.Cursor = Cursors.Hand;
             lblLocations.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold);
             lblLocations.ForeColor = Color.FromArgb(209, 192, 172);
             lblLocations.Location = new Point(293, 20);
@@ -255,11 +286,15 @@
             lblLocations.Size = new Size(88, 20);
             lblLocations.TabIndex = 4;
             lblLocations.Text = "LOCATIONS";
+            lblLocations.Click += lblLocations_Click;
+            lblLocations.MouseEnter += lblAboutUs_MouseEnter;
+            lblLocations.MouseLeave += lblAboutUs_MouseLeave;
             // 
             // lblOrderOnline
             // 
             lblOrderOnline.AutoSize = true;
             lblOrderOnline.BackColor = Color.Transparent;
+            lblOrderOnline.Cursor = Cursors.Hand;
             lblOrderOnline.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold);
             lblOrderOnline.ForeColor = Color.FromArgb(209, 192, 172);
             lblOrderOnline.Location = new Point(411, 20);
@@ -269,12 +304,15 @@
             lblOrderOnline.TabIndex = 3;
             lblOrderOnline.Text = "ORDER ONLINE";
             lblOrderOnline.Click += lblOrderOnline_Click;
+            lblOrderOnline.MouseEnter += lblAboutUs_MouseEnter;
+            lblOrderOnline.MouseLeave += lblAboutUs_MouseLeave;
             // 
             // lblContact
             // 
             lblContact.Anchor = AnchorStyles.None;
             lblContact.AutoSize = true;
             lblContact.BackColor = Color.Transparent;
+            lblContact.Cursor = Cursors.Hand;
             lblContact.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold);
             lblContact.ForeColor = Color.FromArgb(209, 192, 172);
             lblContact.Location = new Point(556, 20);
@@ -284,6 +322,8 @@
             lblContact.TabIndex = 2;
             lblContact.Text = "CONTACT";
             lblContact.Click += lblContact_Click;
+            lblContact.MouseEnter += lblAboutUs_MouseEnter;
+            lblContact.MouseLeave += lblAboutUs_MouseLeave;
             // 
             // roundedBtnOrderNow
             // 
@@ -296,7 +336,7 @@
             roundedBtnOrderNow.FlatStyle = FlatStyle.Flat;
             roundedBtnOrderNow.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold);
             roundedBtnOrderNow.ForeColor = Color.FromArgb(34, 24, 18);
-            roundedBtnOrderNow.Location = new Point(879, 14);
+            roundedBtnOrderNow.Location = new Point(860, 17);
             roundedBtnOrderNow.Margin = new Padding(20, 12, 0, 0);
             roundedBtnOrderNow.Name = "roundedBtnOrderNow";
             roundedBtnOrderNow.Size = new Size(125, 38);
@@ -340,7 +380,7 @@
             pnlHero.Controls.Add(lblHeadline);
             pnlHero.Location = new Point(0, 0);
             pnlHero.Name = "pnlHero";
-            pnlHero.Size = new Size(1249, 551);
+            pnlHero.Size = new Size(1299, 551);
             pnlHero.TabIndex = 1;
             pnlHero.Paint += pnlHero_Paint;
             // 
@@ -408,16 +448,17 @@
             // 
             // pnlPageContainer
             // 
-            pnlPageContainer.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+            pnlPageContainer.AutoScroll = true;
             pnlPageContainer.BackColor = Color.FromArgb(242, 236, 228);
             pnlPageContainer.Controls.Add(pnlFooter);
             pnlPageContainer.Controls.Add(pnlNewsLetter);
             pnlPageContainer.Controls.Add(pnlHomeMenu);
             pnlPageContainer.Controls.Add(pnlStory);
             pnlPageContainer.Controls.Add(pnlHero);
+            pnlPageContainer.Dock = DockStyle.Fill;
             pnlPageContainer.Location = new Point(0, 70);
             pnlPageContainer.Name = "pnlPageContainer";
-            pnlPageContainer.Size = new Size(1266, 1960);
+            pnlPageContainer.Size = new Size(1249, 679);
             pnlPageContainer.TabIndex = 2;
             pnlPageContainer.Paint += pnlPageContainer_Paint;
             // 
@@ -428,7 +469,7 @@
             pnlFooter.Controls.Add(tblFooter);
             pnlFooter.Location = new Point(0, 1600);
             pnlFooter.Name = "pnlFooter";
-            pnlFooter.Size = new Size(1266, 280);
+            pnlFooter.Size = new Size(1282, 280);
             pnlFooter.TabIndex = 5;
             // 
             // tblFooter
@@ -694,7 +735,7 @@
             pnlNewsLetter.Controls.Add(tblNewsLetter);
             pnlNewsLetter.Location = new Point(0, 1370);
             pnlNewsLetter.Name = "pnlNewsLetter";
-            pnlNewsLetter.Size = new Size(1266, 226);
+            pnlNewsLetter.Size = new Size(1282, 226);
             pnlNewsLetter.TabIndex = 4;
             // 
             // pnlBGNewsLeafDesign
@@ -989,7 +1030,7 @@
             pnlHomeMenu.Controls.Add(lblHomeMenu);
             pnlHomeMenu.Location = new Point(0, 970);
             pnlHomeMenu.Name = "pnlHomeMenu";
-            pnlHomeMenu.Size = new Size(2266, 400);
+            pnlHomeMenu.Size = new Size(2147, 400);
             pnlHomeMenu.TabIndex = 3;
             pnlHomeMenu.Paint += pnlHomeMenu_Paint;
             // 
@@ -1011,7 +1052,7 @@
             tblExploreOurMenu1.Name = "tblExploreOurMenu1";
             tblExploreOurMenu1.RowCount = 1;
             tblExploreOurMenu1.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
-            tblExploreOurMenu1.Size = new Size(1263, 320);
+            tblExploreOurMenu1.Size = new Size(1144, 320);
             tblExploreOurMenu1.TabIndex = 1;
             // 
             // pnlTableMenu5
@@ -1021,10 +1062,10 @@
             pnlTableMenu5.Controls.Add(pnlTabMenuOverlay5);
             pnlTableMenu5.Cursor = Cursors.Hand;
             pnlTableMenu5.Dock = DockStyle.Fill;
-            pnlTableMenu5.Location = new Point(1018, 10);
+            pnlTableMenu5.Location = new Point(922, 10);
             pnlTableMenu5.Margin = new Padding(10);
             pnlTableMenu5.Name = "pnlTableMenu5";
-            pnlTableMenu5.Size = new Size(235, 300);
+            pnlTableMenu5.Size = new Size(212, 300);
             pnlTableMenu5.TabIndex = 4;
             // 
             // pnlTabMenuOverlay5
@@ -1035,7 +1076,7 @@
             pnlTabMenuOverlay5.Dock = DockStyle.Bottom;
             pnlTabMenuOverlay5.Location = new Point(0, 0);
             pnlTabMenuOverlay5.Name = "pnlTabMenuOverlay5";
-            pnlTabMenuOverlay5.Size = new Size(235, 300);
+            pnlTabMenuOverlay5.Size = new Size(212, 300);
             pnlTabMenuOverlay5.TabIndex = 1;
             // 
             // lblTabViewAll5
@@ -1069,10 +1110,10 @@
             pnlTableMenu4.Controls.Add(pnlTabMenuOverlay4);
             pnlTableMenu4.Cursor = Cursors.Hand;
             pnlTableMenu4.Dock = DockStyle.Fill;
-            pnlTableMenu4.Location = new Point(766, 10);
+            pnlTableMenu4.Location = new Point(694, 10);
             pnlTableMenu4.Margin = new Padding(10);
             pnlTableMenu4.Name = "pnlTableMenu4";
-            pnlTableMenu4.Size = new Size(232, 300);
+            pnlTableMenu4.Size = new Size(208, 300);
             pnlTableMenu4.TabIndex = 3;
             // 
             // pnlTabMenuOverlay4
@@ -1083,7 +1124,7 @@
             pnlTabMenuOverlay4.Dock = DockStyle.Bottom;
             pnlTabMenuOverlay4.Location = new Point(0, 0);
             pnlTabMenuOverlay4.Name = "pnlTabMenuOverlay4";
-            pnlTabMenuOverlay4.Size = new Size(232, 300);
+            pnlTabMenuOverlay4.Size = new Size(208, 300);
             pnlTabMenuOverlay4.TabIndex = 1;
             // 
             // lblTabViewAll4
@@ -1117,10 +1158,10 @@
             pnlTableMenu3.Controls.Add(pnlTabMenuOverlay3);
             pnlTableMenu3.Cursor = Cursors.Hand;
             pnlTableMenu3.Dock = DockStyle.Fill;
-            pnlTableMenu3.Location = new Point(514, 10);
+            pnlTableMenu3.Location = new Point(466, 10);
             pnlTableMenu3.Margin = new Padding(10);
             pnlTableMenu3.Name = "pnlTableMenu3";
-            pnlTableMenu3.Size = new Size(232, 300);
+            pnlTableMenu3.Size = new Size(208, 300);
             pnlTableMenu3.TabIndex = 2;
             // 
             // pnlTabMenuOverlay3
@@ -1131,7 +1172,7 @@
             pnlTabMenuOverlay3.Dock = DockStyle.Bottom;
             pnlTabMenuOverlay3.Location = new Point(0, 0);
             pnlTabMenuOverlay3.Name = "pnlTabMenuOverlay3";
-            pnlTabMenuOverlay3.Size = new Size(232, 300);
+            pnlTabMenuOverlay3.Size = new Size(208, 300);
             pnlTabMenuOverlay3.TabIndex = 1;
             // 
             // lblTabViewAll3
@@ -1165,10 +1206,10 @@
             pnlTableMenu2.Controls.Add(pnlTabMenuOverlay2);
             pnlTableMenu2.Cursor = Cursors.Hand;
             pnlTableMenu2.Dock = DockStyle.Fill;
-            pnlTableMenu2.Location = new Point(262, 10);
+            pnlTableMenu2.Location = new Point(238, 10);
             pnlTableMenu2.Margin = new Padding(10);
             pnlTableMenu2.Name = "pnlTableMenu2";
-            pnlTableMenu2.Size = new Size(232, 300);
+            pnlTableMenu2.Size = new Size(208, 300);
             pnlTableMenu2.TabIndex = 1;
             pnlTableMenu2.Paint += pnlTableMenu2_Paint;
             // 
@@ -1180,7 +1221,7 @@
             pnlTabMenuOverlay2.Dock = DockStyle.Bottom;
             pnlTabMenuOverlay2.Location = new Point(0, 0);
             pnlTabMenuOverlay2.Name = "pnlTabMenuOverlay2";
-            pnlTabMenuOverlay2.Size = new Size(232, 300);
+            pnlTabMenuOverlay2.Size = new Size(208, 300);
             pnlTabMenuOverlay2.TabIndex = 1;
             // 
             // lblTabViewAll2
@@ -1217,7 +1258,7 @@
             pnlTableMenu1.Location = new Point(10, 10);
             pnlTableMenu1.Margin = new Padding(10);
             pnlTableMenu1.Name = "pnlTableMenu1";
-            pnlTableMenu1.Size = new Size(232, 300);
+            pnlTableMenu1.Size = new Size(208, 300);
             pnlTableMenu1.TabIndex = 0;
             // 
             // pnlTabMenuOverlay1
@@ -1228,7 +1269,7 @@
             pnlTabMenuOverlay1.Dock = DockStyle.Bottom;
             pnlTabMenuOverlay1.Location = new Point(0, 0);
             pnlTabMenuOverlay1.Name = "pnlTabMenuOverlay1";
-            pnlTabMenuOverlay1.Size = new Size(232, 300);
+            pnlTabMenuOverlay1.Size = new Size(208, 300);
             pnlTabMenuOverlay1.TabIndex = 0;
             // 
             // lblTabViewAll1
@@ -1284,7 +1325,7 @@
             pnlStory.ForeColor = Color.FromArgb(34, 24, 18);
             pnlStory.Location = new Point(0, 550);
             pnlStory.Name = "pnlStory";
-            pnlStory.Size = new Size(1266, 420);
+            pnlStory.Size = new Size(1265, 420);
             pnlStory.TabIndex = 2;
             // 
             // roundedBtnLearnMore
@@ -1351,19 +1392,17 @@
             picStoryBox.TabIndex = 0;
             picStoryBox.TabStop = false;
             // 
-            // Form1
+            // Homepage
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            AutoScroll = true;
             BackColor = Color.FromArgb(242, 236, 228);
-            ClientSize = new Size(1300, 788);
+            ClientSize = new Size(1249, 749);
             Controls.Add(pnlPageContainer);
             Controls.Add(panelNavigation);
             DoubleBuffered = true;
             FormBorderStyle = FormBorderStyle.None;
-            Location = new Point(0, 70);
-            Name = "Form1";
+            Name = "Homepage";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "CafeManagement";
             WindowState = FormWindowState.Maximized;
@@ -1522,5 +1561,6 @@
         private Label lblFooterFindAStore;
         private RoundedButton roundedbtnViewLocations;
         private PictureBox MainLogoFooter;
+        private RoundedButton appCloseBtn;
     }
 }

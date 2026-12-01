@@ -30,9 +30,9 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(LoginForm));
             pnlLogin = new Panel();
+            LoginLogo = new PictureBox();
             btnSignUp = new Button();
             btnLogin = new Button();
-            pictureBox1 = new PictureBox();
             txtPassword = new TextBox();
             lblPassword = new Label();
             txtUsername = new TextBox();
@@ -41,17 +41,21 @@
             label1 = new Label();
             panel1 = new Panel();
             btnClose = new Button();
+            pictureBox1 = new PictureBox();
+            pictureBox2 = new PictureBox();
             pnlLogin.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)LoginLogo).BeginInit();
             panel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
             // pnlLogin
             // 
             pnlLogin.BackColor = Color.White;
+            pnlLogin.Controls.Add(LoginLogo);
             pnlLogin.Controls.Add(btnSignUp);
             pnlLogin.Controls.Add(btnLogin);
-            pnlLogin.Controls.Add(pictureBox1);
             pnlLogin.Controls.Add(txtPassword);
             pnlLogin.Controls.Add(lblPassword);
             pnlLogin.Controls.Add(txtUsername);
@@ -63,6 +67,17 @@
             pnlLogin.Name = "pnlLogin";
             pnlLogin.Size = new Size(454, 322);
             pnlLogin.TabIndex = 0;
+            // 
+            // LoginLogo
+            // 
+            LoginLogo.Image = Properties.Resources.coffeicon;
+            LoginLogo.Location = new Point(198, 4);
+            LoginLogo.Margin = new Padding(3, 4, 3, 4);
+            LoginLogo.Name = "LoginLogo";
+            LoginLogo.Size = new Size(51, 55);
+            LoginLogo.SizeMode = PictureBoxSizeMode.Zoom;
+            LoginLogo.TabIndex = 9;
+            LoginLogo.TabStop = false;
             // 
             // btnSignUp
             // 
@@ -83,18 +98,6 @@
             btnLogin.Text = "Login";
             btnLogin.UseVisualStyleBackColor = true;
             btnLogin.Click += btnLogin_Click;
-            // 
-            // pictureBox1
-            // 
-            pictureBox1.BackColor = Color.Transparent;
-            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(166, -1);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(125, 62);
-            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox1.TabIndex = 6;
-            pictureBox1.TabStop = false;
-            pictureBox1.Click += pictureBox1_Click;
             // 
             // txtPassword
             // 
@@ -163,6 +166,7 @@
             // panel1
             // 
             panel1.BackColor = Color.FromArgb(43, 39, 38);
+            panel1.Controls.Add(pictureBox1);
             panel1.Controls.Add(btnClose);
             panel1.Dock = DockStyle.Top;
             panel1.Location = new Point(0, 0);
@@ -186,6 +190,27 @@
             btnClose.UseVisualStyleBackColor = true;
             btnClose.Click += btnClose_Click;
             // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = Properties.Resources.coffeicon;
+            pictureBox1.Location = new Point(3, 1);
+            pictureBox1.Margin = new Padding(3, 4, 3, 4);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(51, 55);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 10;
+            pictureBox1.TabStop = false;
+            // 
+            // pictureBox2
+            // 
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(-143, -2);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(657, 405);
+            pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox2.TabIndex = 8;
+            pictureBox2.TabStop = false;
+            // 
             // LoginForm
             // 
             AcceptButton = btnLogin;
@@ -195,6 +220,7 @@
             ClientSize = new Size(514, 401);
             Controls.Add(pnlLogin);
             Controls.Add(panel1);
+            Controls.Add(pictureBox2);
             FormBorderStyle = FormBorderStyle.None;
             MaximizeBox = false;
             Name = "LoginForm";
@@ -203,8 +229,10 @@
             Load += Form1_Load;
             pnlLogin.ResumeLayout(false);
             pnlLogin.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)LoginLogo).EndInit();
             panel1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
         }
 
@@ -217,10 +245,12 @@
         private TextBox txtUsername;
         private TextBox txtPassword;
         private Label lblPassword;
-        private PictureBox pictureBox1;
         private Button btnSignUp;
         private Button btnLogin;
         private Panel panel1;
         private Button btnClose;
+        private PictureBox LoginLogo;
+        private PictureBox pictureBox1;
+        private PictureBox pictureBox2;
     }
 }

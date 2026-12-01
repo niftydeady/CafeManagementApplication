@@ -4,7 +4,6 @@ C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\bin\Debug\net11.0-windows\Cafe
 C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\bin\Debug\net11.0-windows\CafeTest3.runtimeconfig.dev.json
 C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\bin\Debug\net11.0-windows\CafeTest3.dll
 C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\bin\Debug\net11.0-windows\CafeTest3.pdb
-C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.Form1.resources
 C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.Properties.Resources.resources
 C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.csproj.GenerateResource.cache
 C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.GeneratedMSBuildEditorConfig.editorconfig
@@ -17,3 +16,9 @@ C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\Cafe
 C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.genruntimeconfig.cache
 C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\ref\CafeTest3.dll
 C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.csproj.Up2Date
+C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.Homepage.resources
+C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.LoginForm.resources
+C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.SignUpForm.resources
+C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.About_us.resources
+C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.Contact.resources
+C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.Location.resources

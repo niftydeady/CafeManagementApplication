@@ -29,7 +29,8 @@ namespace CafeTest3
 
         private void lblContact_Click(object sender, EventArgs e)
         {
-
+            Contact Contact = new Contact();
+            Contact.ShowDialog();
         }
 
         private void lblHome_Click(object sender, EventArgs e)
@@ -143,6 +144,35 @@ namespace CafeTest3
         private void lblFooterFindSub_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void lblAboutUs_MouseEnter(object sender, EventArgs e)
+        {
+            if (sender is Label lbl)
+                lbl.ForeColor = Color.White;
+        }
+
+        private void lblAboutUs_MouseLeave(object sender, EventArgs e)
+        {
+            if (sender is Label lbl)
+                lbl.ForeColor = Color.FromArgb(209, 192, 172);
+        }
+
+        private void appCloseBtn_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void lblAboutUs_Click(object sender, EventArgs e)
+        {
+            About_us AboutUs = new About_us();
+            AboutUs.ShowDialog();
+        }
+
+        private void lblLocations_Click(object sender, EventArgs e)
+        {
+            Location Location = new Location();
+            Location.ShowDialog();
         }
     }
 }
