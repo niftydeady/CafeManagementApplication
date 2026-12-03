@@ -121,8 +121,8 @@
   <data name="dessertsMenu" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\dessertsMenu.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="handshakes" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\handshakes.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="shopping-bag" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shopping-bag.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Iced Caramel" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Iced Caramel.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -148,11 +148,17 @@
   <data name="hearticon" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\hearticon.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="NewsLeafDesign" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\NewsLeafDesign.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="leaf" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\leaf.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="tblleaf" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\tblleaf.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="CatLatte" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\CatLatte.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="baglast" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\baglast.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -178,10 +184,10 @@
   <data name="coffebeans" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\coffebeans.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="shopping-bag" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\shopping-bag.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="handshakes" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\handshakes.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="NewsLeafDesign" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\NewsLeafDesign.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="beveragesmenu" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\beveragesmenu.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>

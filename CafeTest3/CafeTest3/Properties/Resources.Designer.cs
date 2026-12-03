@@ -83,6 +83,16 @@ namespace CafeTest3.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap beveragesmenu {
+            get {
+                object obj = ResourceManager.GetObject("beveragesmenu", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap black_shopping {
             get {
                 object obj = ResourceManager.GetObject("black-shopping", resourceCulture);
@@ -116,6 +126,16 @@ namespace CafeTest3.Properties {
         internal static System.Drawing.Bitmap CafeMan {
             get {
                 object obj = ResourceManager.GetObject("CafeMan", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap CatLatte {
+            get {
+                object obj = ResourceManager.GetObject("CatLatte", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

@@ -22,3 +22,5 @@ C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\Cafe
 C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.About_us.resources
 C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.Contact.resources
 C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.Location.resources
+C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.MenuCard.resources
+C:\Users\Toshiba\source\repos\CafeTest3\CafeTest3\obj\Debug\net11.0-windows\CafeTest3.MenuPage.resources
