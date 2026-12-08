@@ -41,6 +41,11 @@
             lblCatFood = new Label();
             lblCatCoffee = new Label();
             lblCatTrends = new Label();
+            lblSectionTitle = new Label();
+            roundedBtnFilterAll = new RoundedButton();
+            roundedBtnFilterPlant = new RoundedButton();
+            roundedBtnFilterDecaf = new RoundedButton();
+            flpMenuGrid = new FlowLayoutPanel();
             pnlMenuHero.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pbMenuHero).BeginInit();
             CategoryPanel.SuspendLayout();
@@ -128,7 +133,7 @@
             CategoryPanel.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             CategoryPanel.BackColor = Color.White;
             CategoryPanel.Controls.Add(pnlCatIndicator);
-            CategoryPanel.Controls.Add(lblCatBeverages);
+            CategoryPanel.Controls.Add(this.lblCatBeverages);
             CategoryPanel.Controls.Add(lblCatDesserts);
             CategoryPanel.Controls.Add(lblCatFood);
             CategoryPanel.Controls.Add(lblCatCoffee);
@@ -137,6 +142,7 @@
             CategoryPanel.Name = "CategoryPanel";
             CategoryPanel.Size = new Size(1249, 55);
             CategoryPanel.TabIndex = 1;
+            CategoryPanel.Paint += CategoryPanel_Paint;
             // 
             // pnlCatIndicator
             // 
@@ -145,6 +151,7 @@
             pnlCatIndicator.Name = "pnlCatIndicator";
             pnlCatIndicator.Size = new Size(166, 3);
             pnlCatIndicator.TabIndex = 7;
+            pnlCatIndicator.Paint += pnlCatIndicator_Paint;
             // 
             // lblCatBeverages
             // 
@@ -211,14 +218,96 @@
             lblCatTrends.TextAlign = ContentAlignment.MiddleCenter;
             lblCatTrends.Click += lblCatTrends_Click;
             // 
+            // lblSectionTitle
+            // 
+            lblSectionTitle.AutoSize = true;
+            lblSectionTitle.BackColor = Color.Transparent;
+            lblSectionTitle.Font = new Font("Georgia", 21.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblSectionTitle.ForeColor = Color.FromArgb(34, 24, 18);
+            lblSectionTitle.Location = new Point(122, 445);
+            lblSectionTitle.Name = "lblSectionTitle";
+            lblSectionTitle.Size = new Size(255, 34);
+            lblSectionTitle.TabIndex = 2;
+            lblSectionTitle.Text = "But first, coffee.";
+            // 
+            // roundedBtnFilterAll
+            // 
+            roundedBtnFilterAll.BackColor = Color.White;
+            roundedBtnFilterAll.BorderColor = Color.FromArgb(215, 208, 200);
+            roundedBtnFilterAll.BorderRadius = 8;
+            roundedBtnFilterAll.BorderSize = 1;
+            roundedBtnFilterAll.Cursor = Cursors.Hand;
+            roundedBtnFilterAll.FlatAppearance.BorderSize = 0;
+            roundedBtnFilterAll.FlatStyle = FlatStyle.Flat;
+            roundedBtnFilterAll.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            roundedBtnFilterAll.ForeColor = Color.FromArgb(80, 70, 65);
+            roundedBtnFilterAll.Location = new Point(869, 449);
+            roundedBtnFilterAll.Name = "roundedBtnFilterAll";
+            roundedBtnFilterAll.Size = new Size(56, 34);
+            roundedBtnFilterAll.TabIndex = 3;
+            roundedBtnFilterAll.Text = "All";
+            roundedBtnFilterAll.UseVisualStyleBackColor = false;
+            // 
+            // btnFilterPlant
+            // 
+            roundedBtnFilterPlant.BackColor = Color.White;
+            roundedBtnFilterPlant.BorderColor = Color.FromArgb(215, 208, 200);
+            roundedBtnFilterPlant.BorderRadius = 8;
+            roundedBtnFilterPlant.BorderSize = 1;
+            roundedBtnFilterPlant.Cursor = Cursors.Hand;
+            roundedBtnFilterPlant.FlatAppearance.BorderSize = 0;
+            roundedBtnFilterPlant.FlatStyle = FlatStyle.Flat;
+            roundedBtnFilterPlant.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            roundedBtnFilterPlant.ForeColor = Color.FromArgb(80, 70, 65);
+            roundedBtnFilterPlant.Location = new Point(931, 449);
+            roundedBtnFilterPlant.Name = "roundedBtnFilterPlant";
+            roundedBtnFilterPlant.Size = new Size(108, 34);
+            roundedBtnFilterPlant.TabIndex = 4;
+            roundedBtnFilterPlant.Text = "Plant-based";
+            roundedBtnFilterPlant.UseVisualStyleBackColor = false;
+            // 
+            // btnFilterDecaf
+            // 
+            roundedBtnFilterDecaf.BackColor = Color.White;
+            roundedBtnFilterDecaf.BorderColor = Color.FromArgb(215, 208, 200);
+            roundedBtnFilterDecaf.BorderRadius = 8;
+            roundedBtnFilterDecaf.BorderSize = 1;
+            roundedBtnFilterDecaf.Cursor = Cursors.Hand;
+            roundedBtnFilterDecaf.FlatAppearance.BorderSize = 0;
+            roundedBtnFilterDecaf.FlatStyle = FlatStyle.Flat;
+            roundedBtnFilterDecaf.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            roundedBtnFilterDecaf.ForeColor = Color.FromArgb(80, 70, 65);
+            roundedBtnFilterDecaf.Location = new Point(1045, 449);
+            roundedBtnFilterDecaf.Name = "roundedBtnFilterDecaf";
+            roundedBtnFilterDecaf.Size = new Size(149, 34);
+            roundedBtnFilterDecaf.TabIndex = 5;
+            roundedBtnFilterDecaf.Text = "Decaf Available";
+            roundedBtnFilterDecaf.UseVisualStyleBackColor = false;
+            roundedBtnFilterDecaf.Click += roundedBtnMenuFilterDecaf_Click;
+            // 
+            // flpMenuGrid
+            // 
+            flpMenuGrid.AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            flpMenuGrid.BackColor = Color.Transparent;
+            flpMenuGrid.Location = new Point(100, 505);
+            flpMenuGrid.Name = "flpMenuGrid";
+            flpMenuGrid.Size = new Size(1080, 450);
+            flpMenuGrid.TabIndex = 6;
+            // 
             // MenuPage
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             AutoSizeMode = AutoSizeMode.GrowAndShrink;
             BackColor = Color.FromArgb(247, 244, 239);
+            Controls.Add(flpMenuGrid);
+            Controls.Add(roundedBtnFilterDecaf);
+            Controls.Add(roundedBtnFilterPlant);
+            Controls.Add(roundedBtnFilterAll);
+            Controls.Add(lblSectionTitle);
             Controls.Add(CategoryPanel);
             Controls.Add(pnlMenuHero);
+            Cursor = Cursors.Hand;
             Name = "MenuPage";
             Size = new Size(1249, 1400);
             pnlMenuHero.ResumeLayout(false);
@@ -226,6 +315,7 @@
             ((System.ComponentModel.ISupportInitialize)pbMenuHero).EndInit();
             CategoryPanel.ResumeLayout(false);
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -243,5 +333,10 @@
         private Label lblCatFood;
         private Label lblCatCoffee;
         private Panel pnlCatIndicator;
+        private Label lblSectionTitle;
+        private RoundedButton roundedBtnFilterAll;
+        private RoundedButton roundedBtnFilterPlant;
+        private RoundedButton roundedBtnFilterDecaf;
+        private FlowLayoutPanel flpMenuGrid;
     }
 }
