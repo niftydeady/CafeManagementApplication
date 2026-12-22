@@ -1,4 +1,0 @@
-# Edit the line below to match the exact MySQL/MariaDB connection you use in SQLyog.
-# Common defaults: XAMPP/WAMP/Laragon use User ID=root and an empty Password=.
-# If MySQL Server Installer was used, enter your root password and port (usually 3306).
-Server=localhost;Port=3306;Database=CafeBrewDB;User ID=root;Password=;AllowPublicKeyRetrieval=True;SslMode=Preferred;Connection Timeout=5;
